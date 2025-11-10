@@ -64,7 +64,7 @@ const AgooniPage: NextPage = () => {
           <h2 className="text-2xl font-bold mb-4">About Me</h2>
           <p className="text-lg leading-relaxed">
             Hey everyone! I recently got interested in the world of crypto and came across Austin Griffith&apos;s
-            YouTube channel which led me to Ethereum, SpeedRunEthereum, and now BuidlGuidl. I&apos;ve taken a few coding
+            YouTube channel which led me to Ethereum, Speedrun Ethereum, and now BuidlGuidl. I&apos;ve taken a few coding
             courses, so I understand the basic logic of things, but learning Solidity and exploring this whole SRE and
             buidlguidl ecosystem has been really cool.
           </p>
